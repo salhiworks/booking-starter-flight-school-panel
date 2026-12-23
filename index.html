@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Cloudbase Flying · Discovery flights and first lessons, Boulder</title>
+    <meta name="description" content="Fly a small airplane over Boulder with an instructor beside you. See every flight with its length and price, and request a start time online." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Cloudbase Flying · Discovery flights and first lessons, Boulder" />
+    <meta property="og:description" content="Fly a small airplane over Boulder with an instructor beside you. See every flight with its length and price, and request a start time online." />
+    <meta name="theme-color" content="#0a2142" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- The view from the left seat (its tall crop on phones): preloaded so the first screen paints with it.
+         Keep in step with <Photo> in src/components/Hero.tsx. -->
+    <link rel="preload" as="image" type="image/avif" fetchpriority="high" media="(orientation: portrait)" href="/photos/cockpit-tall-780.avif" imagesrcset="/photos/cockpit-tall-480.avif 480w, /photos/cockpit-tall-780.avif 780w, /photos/cockpit-tall-1170.avif 1170w" imagesizes="100vw" />
+    <link rel="preload" as="image" type="image/avif" fetchpriority="high" media="(orientation: landscape)" href="/photos/cockpit-1440.avif" imagesrcset="/photos/cockpit-900.avif 900w, /photos/cockpit-1440.avif 1440w, /photos/cockpit-1800.avif 1800w, /photos/cockpit-2400.avif 2400w" imagesizes="max(100vw, 150vh)" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

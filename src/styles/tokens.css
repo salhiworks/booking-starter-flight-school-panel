@@ -1,0 +1,75 @@
+/* Every value this design uses. The page's own CSS (site.css) and the booking sheet (booking.css) read them;
+   --accent and its three derived tones are set at run time from the owner's colour (src/lib/accent.ts). */
+:root {
+  /* Page */
+  --paper: #f3f6f8;
+  --raised: #ffffff;
+  --ink: #0a2142;
+  --soft: #2c405c; /* reading text */
+  --muted: #536479; /* small text: 4.5:1 or more on --paper */
+  --line: #cfd8e0;
+  --dark: #22262b; /* the instrument panel */
+  --darker: #131619; /* the panel in the shadow of the glareshield */
+  --night: #0a2e5c; /* the sky at height */
+  --low: #2f6fa8; /* the sky near the ground */
+  --on-dark: #f3f6f8;
+  --on-dark-muted: #b3bcc6;
+  --green: #35b56a; /* the normal-range arc on an instrument */
+  --strip: #f8f7f1; /* a flight strip's paper */
+  --danger: #b3261e;
+
+  --accent: #ff6b1a;
+  --on-accent: #06182f;
+  --accent-ink: #b0440a;
+  --accent-light: #ff8a49;
+
+  /* Type */
+  --font-display: 'B612', 'Trebuchet MS', sans-serif;
+  --font-text: 'B612', 'Trebuchet MS', sans-serif;
+  --font-label: 'B612 Mono', ui-monospace, monospace;
+  --font-figure: 'Saira Condensed', 'Arial Narrow', sans-serif;
+
+  /* Shape and rhythm */
+  --radius: 3px;
+  --radius-lg: 4px;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --screen: 100svh; /* the first screen's height */
+
+  /* The booking sheet (booking.css reads only these) */
+  --bk-bg: var(--paper);
+  --bk-ink: var(--ink);
+  --bk-soft: var(--soft);
+  --bk-muted: var(--muted);
+  --bk-line: var(--line);
+  --bk-line-strong: #74869a; /* borders of inputs: 3:1 or more on --bk-field */
+  --bk-field: var(--raised);
+  --bk-wash: color-mix(in srgb, var(--accent) 9%, transparent);
+  --bk-accent: var(--accent);
+  --bk-on-accent: var(--on-accent);
+  --bk-accent-ink: var(--accent-ink);
+  --bk-danger: var(--danger);
+  --bk-head-bg: var(--dark);
+  --bk-head-ink: var(--on-dark);
+  --bk-head-line: #000;
+  --bk-summary-bg: var(--dark);
+  --bk-summary-ink: var(--on-dark);
+  --bk-summary-muted: var(--on-dark-muted);
+  --bk-summary-line: #454c54;
+  --bk-veil: rgb(6 24 47 / 0.6);
+  --bk-radius: var(--radius);
+  --bk-radius-lg: var(--radius-lg);
+  --bk-day-radius: var(--radius);
+  --bk-title-font: var(--font-display);
+  --bk-title-weight: 700;
+  --bk-title-tracking: -0.02em;
+  --bk-title-case: none;
+  --bk-label-font: var(--font-label);
+  --bk-label-weight: 400;
+  --bk-label-size: 0.8125rem;
+  --bk-label-case: none;
+  --bk-label-tracking: 0;
+  --bk-aside: 38%; /* split layout: the brand pane's width */
+}
+/* The Live Demo's floating bar keeps its own strip under the first screen. */
+:root:has(.bdock) { --screen: calc(100svh - 4.75rem); }
