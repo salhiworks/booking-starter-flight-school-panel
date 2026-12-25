@@ -396,3 +396,67 @@ h3 { font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; }
   .sheet [data-picker='ledger'] .pick__meta { grid-column: 1; grid-row: auto; justify-self: start; }
   .sheet .pick__duration, .sheet .pick__price { font-size: 1.5rem; }
 }
+
+/* A long business name wraps between its words inside the header on phones; a name that fits on one line looks the same as before. */
+@media (max-width: 767.98px) {
+  .site-header {
+    height: auto;
+    min-height: 4.25rem;
+  }
+
+  .site-header .wordmark {
+    flex-shrink: 1000;
+    min-width: min-content;
+    margin-block: 0.375rem;
+    line-height: 1.15;
+    white-space: normal;
+    text-wrap: balance;
+  }
+
+  .site-header .wordmark svg {
+    flex: none;
+  }
+}
+
+@media (max-width: 619px) {
+  .site-header {
+    min-height: 3.75rem;
+  }
+}
+
+@media (max-width: 335.98px) {
+  .site-header {
+    column-gap: 0.5rem;
+  }
+
+  .site-header .wordmark {
+    gap: 0.375rem;
+  }
+
+  .site-header .wordmark svg {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+
+  .site-header .btn--header {
+    padding-inline: 0.75rem;
+  }
+}
+
+/* The header floats over the hero: when the name makes it taller, the page moves down by the same amount and the strip above the hero takes its color. */
+@media (max-width: 767.98px) {
+  .site-header {
+    position: sticky;
+    margin-bottom: -4.25rem;
+  }
+
+  #root:has(.hero) {
+    background: linear-gradient(var(--darker) 8rem, transparent 0);
+  }
+}
+
+@media (max-width: 619px) {
+  .site-header {
+    margin-bottom: -3.75rem;
+  }
+}
