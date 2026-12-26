@@ -460,3 +460,23 @@ h3 { font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; }
     margin-bottom: -3.75rem;
   }
 }
+
+/* Long business names: src/lib/nameFit.ts marks them on <html>, and each takes the room this header really has. Short names stay as drawn. */
+[data-name] .site-header .wordmark { line-height: 1.1; }
+[data-name='long'] .site-header .wordmark { font-size: 0.9375rem; }
+/* Beside a long name on the smallest phones, the mark makes room and Book is a little narrower: one row, all in reach. */
+@media (max-width: 374.98px) {
+  [data-name='long'] .site-header { gap: 0.5rem; }
+  [data-name='long'] .site-header .wordmark svg { display: none; }
+  [data-name='long'] .site-header .btn--header { padding-inline: 0.75rem; }
+}
+@media (max-width: 345.98px) {
+  [data-name='long'] .site-header .wordmark { font-size: 0.875rem; }
+  [data-name='long'] .site-header .btn--header { padding-inline: 0.625rem; font-size: 0.9375rem; }
+}
+@media (min-width: 768px) {
+  [data-name] .site-header .wordmark { flex-shrink: 1000; min-width: min-content; white-space: normal; text-wrap: balance; }
+  .site-header .wordmark svg { flex: none; }
+  [data-name='long'] .site-header .wordmark { font-size: 1rem; }
+  [data-name] .site-nav a { white-space: nowrap; }
+}
